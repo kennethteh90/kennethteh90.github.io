@@ -8,3 +8,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kennethteh90.github.io/sitemap.xml
+Sitemap: https://kennethteh90.github.io/sitemap.txt

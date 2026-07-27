@@ -1,0 +1,7 @@
+https://kennethteh90.github.io/
+https://kennethteh90.github.io/demos/eligibility-lab/
+https://kennethteh90.github.io/demos/rewards-ledger/
+https://kennethteh90.github.io/demos/ai-assisted-delivery/
+https://kennethteh90.github.io/notes/ai-throughput-is-a-systems-problem/
+https://kennethteh90.github.io/notes/design-apis-for-debugging/
+https://kennethteh90.github.io/notes/product-judgment-in-backend-architecture/
