@@ -5,8 +5,19 @@
   "url": "https://kennethteh90.github.io/",
   "jobTitle": "Lead Engineer",
   "location": "Singapore",
-  "currentOrganization": "Crypto.com",
-  "summary": "Product-minded backend engineering leader specialising in fintech platforms, payments, card systems, rewards, onboarding, distributed systems, API design, and evidence-driven AI-assisted delivery.",
+  "employmentStatus": "open_to_opportunities",
+  "lastRole": {
+    "organization": "Crypto.com",
+    "title": "Lead Engineer",
+    "endDate": "2026-08",
+    "highlights": [
+      "Multi-region card onboarding",
+      "KYC and funnel instrumentation",
+      "Real-money rewards and settlement"
+    ]
+  },
+  "email": "kennethteh90@gmail.com",
+  "summary": "Product-minded backend engineering leader specialising in fintech platforms, payments, card systems, rewards, onboarding, distributed systems, API design, and evidence-driven AI-assisted delivery. Open to Lead and Staff backend roles in Singapore.",
   "openTo": [
     "Lead Engineer",
     "Staff Backend Engineer",

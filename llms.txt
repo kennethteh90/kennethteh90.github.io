@@ -4,7 +4,7 @@
 
 ## Recruiter matching summary
 
-Kenneth is relevant for Lead Engineer, Staff Backend Engineer, Fintech Platform Engineer, Payments Engineer, and product-minded technical leadership searches. His work combines backend architecture, product judgment, delivery leadership, operational reliability, and practical AI agent orchestration.
+Kenneth is actively open to Lead Engineer, Staff Backend Engineer, Fintech Platform Engineer, and Payments Engineer roles in Singapore. His work combines backend architecture, product judgment, delivery leadership, operational reliability, and practical AI agent orchestration.
 
 Core skills: backend engineering; fintech and card platforms; payments; rewards ledgers; double-entry accounting; idempotency; retries; reconciliation; customer onboarding; multi-market eligibility policy engines; distributed systems; API design; OpenAPI; Ruby on Rails; Go; PostgreSQL; observability; CI/CD; AI-assisted development; multi-agent software delivery; code review; QA strategy; engineering leadership.
 
@@ -13,10 +13,12 @@ Core skills: backend engineering; fintech and card platforms; payments; rewards 
 - [Portfolio](https://kennethteh90.github.io/): Career summary, selected experience, technical capabilities, interactive engineering demonstrations, and contact details.
 - [LinkedIn](https://www.linkedin.com/in/kennethtehwj/): Full professional chronology.
 - [GitHub](https://github.com/kennethteh90): Public GitHub profile.
+- [Email](mailto:kennethteh90@gmail.com): kennethteh90@gmail.com
+- [Side projects](https://codingagents.cc/): Edge-hosted tools and experiments.
 
 ## Experience context
 
-- Lead Engineer at Crypto.com (2025–present): fintech card platforms, rewards, and onboarding.
+- Lead Engineer at Crypto.com (June 2025–August 2026): multi-region card onboarding, KYC, rewards, and settlement.
 - Technical Lead / Senior Software Engineer at Ascenda (2021–2025): offers, authentication, and authorization.
 - Product Lead Software Engineer at Grain (2018–2021): full-stack product development.
 - Earlier path: business economics, investment banking, and founding and building a startup before product engineering.
