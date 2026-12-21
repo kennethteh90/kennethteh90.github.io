@@ -1,37 +1,38 @@
 # Kenneth Teh — Lead Engineer
 
-> Kenneth Teh is a product-minded Lead Engineer in Singapore specialising in backend systems, fintech platforms, payments, card systems, rewards, onboarding, distributed systems, API design, and evidence-driven AI-assisted software delivery.
+> Product-minded backend leader in Singapore, open to Lead and Staff backend roles in fintech, payments, cards, and platform engineering.
 
-## Recruiter matching summary
+Kenneth is a product-minded backend engineering leader in Singapore with 8+ years in fintech and payments. Canonical portfolio: https://kennethteh90.github.io/
 
-Kenneth is actively open to Lead Engineer, Staff Backend Engineer, Fintech Platform Engineer, and Payments Engineer roles in Singapore. His work combines backend architecture, product judgment, delivery leadership, operational reliability, and practical AI agent orchestration.
+## Recruiter matching (30 seconds)
 
-Core skills: backend engineering; fintech and card platforms; payments; rewards ledgers; double-entry accounting; idempotency; retries; reconciliation; customer onboarding; multi-market eligibility policy engines; distributed systems; API design; OpenAPI; Ruby on Rails; Go; PostgreSQL; observability; CI/CD; AI-assisted development; multi-agent software delivery; code review; QA strategy; engineering leadership.
+- **Open to:** Lead Engineer; Staff Backend Engineer; Fintech Platform Engineer; Payments Engineer; Backend Engineer (senior+).
+- **Strong fit:** Backend / platform / payments / cards / loyalty / crypto-fintech; Ruby on Rails primary; Go and TypeScript in production when needed; Distributed systems: idempotency, workers, observability, vendor integrations; Lead / senior IC with end-to-end ownership and product partnership.
+- **Stack:** Ruby on Rails, PostgreSQL, Redis, RSpec; Go, TypeScript, OpenAPI, Sidekiq/workers in production.
+- **Recent work:** Card onboarding, KYC, rewards/settlement (Crypto.com, ended Aug 2026); loyalty integrations and auth platform (Ascenda).
+- **Contact:** LinkedIn message or InMail — https://www.linkedin.com/in/kennethtehwj/ (no public email or phone on this site).
 
-## Profile
+## Canonical pages
 
-- [Portfolio](https://kennethteh90.github.io/): Career summary, selected experience, technical capabilities, interactive engineering demonstrations, and contact details.
-- [LinkedIn](https://www.linkedin.com/in/kennethtehwj/): Full professional chronology.
-- [GitHub](https://github.com/kennethteh90): Public GitHub profile.
-- [Side projects](https://codingagents.cc/): Edge-hosted tools and experiments.
-- Contact: LinkedIn only (no public email or phone on the portfolio).
+- [Portfolio](https://kennethteh90.github.io/): Experience, workbench demos, engineering notes.
+- [Full LLM career brief](https://kennethteh90.github.io/llms-full.txt): Timeline, bullets, role-fit matrix, stale-index warnings.
+- [Machine-readable profile](https://kennethteh90.github.io/profile.json): JSON for agents and tooling.
+- [LinkedIn](https://www.linkedin.com/in/kennethtehwj/): Full chronology (verify Crypto.com end date on profile).
+- [GitHub](https://github.com/kennethteh90): Code; several repos are historical learning projects.
+- [Side projects](https://codingagents.cc/): Edge-hosted tools (Morning Guard, etc.).
 
-## Experience context
+## Interactive evidence
 
-- Lead Engineer at Crypto.com (June 2025–August 2026): multi-region card onboarding, KYC, rewards, and settlement.
-- Technical Lead / Senior Software Engineer at Ascenda (2021–2025): offers, authentication, and authorization.
-- Product Lead Software Engineer at Grain (2018–2021): full-stack product development.
-- Earlier path: business economics, investment banking, and founding and building a startup before product engineering.
+- [Eligibility Lab](https://kennethteh90.github.io/demos/eligibility-lab/): Multi-market policy engines, Reason codes, Review paths, Policy versioning.
+- [Rewards Ledger](https://kennethteh90.github.io/demos/rewards-ledger/): Double-entry postings, Idempotency, Retries, Refunds/reversals, Reconciliation.
+- [AI Delivery Simulator](https://kennethteh90.github.io/demos/ai-assisted-delivery/): Product discovery, API contracts, Parallel agents, Adversarial review, Human approval gates.
 
-## Interactive demonstrations and evidence
+## Writing
 
-- [Eligibility Lab](https://kennethteh90.github.io/demos/eligibility-lab/): Compares one applicant across Singapore, EU, and US versioned policies. Demonstrates deterministic rules, eligibility thresholds, reason codes, manual review, policy backtesting, and next-best customer actions.
-- [Rewards Ledger](https://kennethteh90.github.io/demos/rewards-ledger/): Persistent browser database with ledger_entries, event_receipts, and balance_projection tables. Demonstrates double-entry postings, idempotency, replay handling, ambiguous timeout recovery, partial refunds, late reversals, projection drift, and reconciliation.
-- [AI Delivery Simulator](https://kennethteh90.github.io/demos/ai-assisted-delivery/): Visitors act as the accountable Lead Engineer from a vague PM request through discovery questions, an 80% product concept, API contracts, repository-grounded tickets, parallel agents, rival-agent review, human approval, iteration, and rollout.
+- [AI throughput is a systems problem](https://kennethteh90.github.io/notes/ai-throughput-is-a-systems-problem/)
+- [Design APIs for debugging at 2 a.m.](https://kennethteh90.github.io/notes/design-apis-for-debugging/)
+- [Product judgment in backend architecture](https://kennethteh90.github.io/notes/product-judgment-in-backend-architecture/)
 
-## Engineering thought leadership
+## Optional
 
-- [AI throughput is a systems problem](https://kennethteh90.github.io/notes/ai-throughput-is-a-systems-problem/): Why generation speed only becomes leverage when review capacity, evidence, observability, and team understanding scale with it.
-- [Design APIs for debugging](https://kennethteh90.github.io/notes/design-apis-for-debugging/): Why reason codes, correlation identifiers, retry guidance, and diagnostic contracts are product capabilities.
-- [Product judgment in backend architecture](https://kennethteh90.github.io/notes/product-judgment-in-backend-architecture/): How data models, state transitions, failure modes, and correction paths define the customer experience.
-
+- [Sitemap](https://kennethteh90.github.io/sitemap.xml)

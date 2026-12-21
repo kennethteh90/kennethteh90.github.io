@@ -1,0 +1,99 @@
+# Kenneth Teh — full public career brief for recruiters and hiring managers
+
+> Last updated: 2026-12-21. **This file is the canonical machine-readable narrative** when search snippets conflict with the live portfolio.
+
+## Identity
+- Name: Kenneth Teh
+- Location: Singapore
+- Title: Lead Engineer (seeking Lead / Staff backend)
+- Education: B.A. Business Economics, UCLA (Magna Cum Laude, Phi Beta Kappa)
+- Portfolio: https://kennethteh90.github.io/
+
+## Current status
+- Product-minded backend leader in Singapore, open to Lead and Staff backend roles in fintech, payments, cards, and platform engineering.
+- Last role ended: 2026-08 (Crypto.com)
+- Available from: 2026-09
+
+## Contact policy
+- Preferred: LinkedIn message or InMail
+- URL: https://www.linkedin.com/in/kennethtehwj/
+- Public email on portfolio: false
+- Public phone on portfolio: false
+- Resume: Available on request after initial LinkedIn conversation
+
+## Role fit matrix
+### Strong fit
+- Backend / platform / payments / cards / loyalty / crypto-fintech
+- Ruby on Rails primary; Go and TypeScript in production when needed
+- Distributed systems: idempotency, workers, observability, vendor integrations
+- Lead / senior IC with end-to-end ownership and product partnership
+- Singapore-based or remote-friendly APAC
+### Needs honest conversation
+- Go-heavy roles: shipped and maintained Go in production, but Ruby is primary day to day
+- Pure frontend-only, mobile-only, or data-science-primary roles
+- Junior or sub-5 YOE unless the JD is explicitly flexible
+### Usually not a fit
+- Licensed financial adviser or other credential-gated roles without the credential
+- On-site outside Singapore without relocation unless clearly remote
+
+## Employment timeline
+### Lead Engineer — Crypto.com (2025-06 → 2026-08)
+Themes: Card onboarding, KYC, Rewards, Settlement, Auth/OTP
+- Owned issuer-side eligibility and multi-region debit/credit card provisioning APIs end to end, with admin diagnostics and re-trigger tooling.
+- Hardened KYC/ID verification gates, address-lineage edge cases, and funnel instrumentation.
+- Delivered prepaid/credit BTC cashback money paths with hedging, clawbacks, and duplicate-guard reliability.
+- Built Go worker pipelines for travel-partner rewards ingest, batch credit, and launch observability.
+- Led v2 mobile Auth/OTP contracts, rate limiting, terminal states, and metrics.
+- Drove OpenAPI discipline and high PR review throughput with AI-augmented self-review and CI feedback loops.
+
+### Technical Lead → Senior Software Engineer — Ascenda Loyalty (2021-02 → 2025-06)
+Themes: Gift cards, Card-linked offers, Auth platform, Supplier integrations
+- Led work across gift card, card-linked offer, and affiliate offer integrations (~$40M transaction volume scope on resume).
+- Configuration-based supplier integration cutting delivery from ~2 months to ~2 weeks.
+- AuthN/AuthZ as a federated service with external bank partners (JWE/JWT).
+- Multi-tenant encryption with partial-match search via blind indexing; H3 geo indexing for performance.
+
+### Product Lead Software Engineer — Grain (2018-02 → 2021-01)
+Themes: E-commerce, Rails, Vue, Fulfillment
+- Owned multiple Rails apps and Vue frontends; PostgreSQL migration and GCP move from Azure.
+- Fulfillment and commerce APIs; integrations reducing daily manual ops.
+
+## Path before engineering
+- Business economics (UCLA), investment banking, founded and operated a startup, then product engineering via bootcamp and Grain.
+
+## Stack
+- Primary: Ruby on Rails, PostgreSQL, Redis, RSpec
+- Also in production: Go, TypeScript, OpenAPI, Sidekiq/workers, Observability, CI/CD
+- Domains: Payments and card platforms; Rewards and loyalty; Onboarding and KYC; Double-entry / ledger thinking; Multi-market policy engines
+
+## Proof-of-work (interview preparation)
+- **Eligibility Lab** (https://kennethteh90.github.io/demos/eligibility-lab/): Multi-market policy engines; Reason codes; Review paths; Policy versioning.
+- **Rewards Ledger** (https://kennethteh90.github.io/demos/rewards-ledger/): Double-entry postings; Idempotency; Retries; Refunds/reversals; Reconciliation.
+- **AI Delivery Simulator** (https://kennethteh90.github.io/demos/ai-assisted-delivery/): Product discovery; API contracts; Parallel agents; Adversarial review; Human approval gates.
+
+## Engineering notes
+- AI throughput is a systems problem: https://kennethteh90.github.io/notes/ai-throughput-is-a-systems-problem/
+- Design APIs for debugging at 2 a.m.: https://kennethteh90.github.io/notes/design-apis-for-debugging/
+- Product judgment in backend architecture: https://kennethteh90.github.io/notes/product-judgment-in-backend-architecture/
+
+## Other public surfaces (verify freshness)
+- Portfolio (canonical): https://kennethteh90.github.io/ (highest)
+- LinkedIn: https://www.linkedin.com/in/kennethtehwj/ (high — May show Crypto.com as current until profile updated)
+- GitHub: https://github.com/kennethteh90 (high — Bio/company may lag; many repos are historical bootcamp-era)
+- Side projects hub: https://codingagents.cc/ (high)
+- Medium: https://kennethteh90.medium.com/ (historical — 2017–2021 Rails/Vue bootcamp-era posts)
+- about.me: https://about.me/kennethteh (may be stale)
+- BrandYourself: http://kennethteh.brandyourself.com/ (may be stale)
+
+## Known stale or third-party data
+- Some search snippets still show 'Building at Crypto.com' or '2025—Now'; portfolio was updated Dec 2026.
+- LinkedIn headline and experience end date for Crypto.com should be verified by the human.
+- GitHub company field may still list Crypto.com until updated.
+- Third-party aggregators (e.g. RocketReach) may list email/phone; not published by Kenneth on the portfolio.
+
+## Suggested interview topics
+- Multi-region card onboarding and issuer-side provisioning APIs
+- Idempotency, ledger-like rewards, and money-path failure modes
+- KYC funnel instrumentation and ops-facing diagnostics
+- Federated auth (JWE/JWT) across apps and bank partners
+- AI-assisted delivery with review design and human approval gates

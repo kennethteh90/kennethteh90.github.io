@@ -1,0 +1,13 @@
+/* TEAM */
+Name: Kenneth Teh
+Role: Lead Engineer (open to opportunities)
+Location: Singapore
+Contact: LinkedIn https://www.linkedin.com/in/kennethtehwj/
+Portfolio: https://kennethteh90.github.io/
+
+/* THANKS */
+Built with Vinext/React; hosted on GitHub Pages.
+
+/* SITE */
+Last update: 2026-12-21
+Languages: English

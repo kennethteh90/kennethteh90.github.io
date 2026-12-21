@@ -1,56 +1,147 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
   "type": "ProfessionalProfile",
+  "lastUpdated": "2026-12-21",
   "name": "Kenneth Teh",
   "url": "https://kennethteh90.github.io/",
   "jobTitle": "Lead Engineer",
   "location": "Singapore",
   "employmentStatus": "open_to_opportunities",
-  "lastRole": {
-    "organization": "Crypto.com",
-    "title": "Lead Engineer",
-    "endDate": "2026-08",
-    "highlights": [
-      "Multi-region card onboarding",
-      "KYC and funnel instrumentation",
-      "Real-money rewards and settlement"
-    ]
-  },
-  "contactVia": [
-    "https://www.linkedin.com/in/kennethtehwj/"
-  ],
-  "summary": "Product-minded backend engineering leader specialising in fintech platforms, payments, card systems, rewards, onboarding, distributed systems, API design, and evidence-driven AI-assisted delivery. Open to Lead and Staff backend roles in Singapore.",
-  "openTo": [
+  "targetRoles": [
     "Lead Engineer",
     "Staff Backend Engineer",
     "Fintech Platform Engineer",
-    "Payments Engineer"
+    "Payments Engineer",
+    "Backend Engineer (senior+)"
   ],
+  "roleFit": {
+    "strong": [
+      "Backend / platform / payments / cards / loyalty / crypto-fintech",
+      "Ruby on Rails primary; Go and TypeScript in production when needed",
+      "Distributed systems: idempotency, workers, observability, vendor integrations",
+      "Lead / senior IC with end-to-end ownership and product partnership",
+      "Singapore-based or remote-friendly APAC"
+    ],
+    "weakerOrNeedsContext": [
+      "Go-heavy roles: shipped and maintained Go in production, but Ruby is primary day to day",
+      "Pure frontend-only, mobile-only, or data-science-primary roles",
+      "Junior or sub-5 YOE unless the JD is explicitly flexible"
+    ],
+    "poorFit": [
+      "Licensed financial adviser or other credential-gated roles without the credential",
+      "On-site outside Singapore without relocation unless clearly remote"
+    ]
+  },
+  "contactPolicy": {
+    "publicEmailOnPortfolio": false,
+    "publicPhoneOnPortfolio": false,
+    "preferredChannel": "LinkedIn message or InMail",
+    "contactVia": [
+      "https://www.linkedin.com/in/kennethtehwj/"
+    ],
+    "resumeSharing": "Available on request after initial LinkedIn conversation"
+  },
+  "summary": "Product-minded backend leader in Singapore, open to Lead and Staff backend roles in fintech, payments, cards, and platform engineering.",
+  "education": "B.A. Business Economics, UCLA (Magna Cum Laude, Phi Beta Kappa)",
+  "experience": [
+    {
+      "organization": "Crypto.com",
+      "title": "Lead Engineer",
+      "location": "Singapore",
+      "start": "2025-06",
+      "end": "2026-08",
+      "themes": [
+        "Card onboarding",
+        "KYC",
+        "Rewards",
+        "Settlement",
+        "Auth/OTP"
+      ],
+      "highlights": [
+        "Owned issuer-side eligibility and multi-region debit/credit card provisioning APIs end to end, with admin diagnostics and re-trigger tooling.",
+        "Hardened KYC/ID verification gates, address-lineage edge cases, and funnel instrumentation.",
+        "Delivered prepaid/credit BTC cashback money paths with hedging, clawbacks, and duplicate-guard reliability.",
+        "Built Go worker pipelines for travel-partner rewards ingest, batch credit, and launch observability.",
+        "Led v2 mobile Auth/OTP contracts, rate limiting, terminal states, and metrics.",
+        "Drove OpenAPI discipline and high PR review throughput with AI-augmented self-review and CI feedback loops."
+      ]
+    },
+    {
+      "organization": "Ascenda Loyalty",
+      "title": "Technical Lead → Senior Software Engineer",
+      "location": "Singapore",
+      "start": "2021-02",
+      "end": "2025-06",
+      "themes": [
+        "Gift cards",
+        "Card-linked offers",
+        "Auth platform",
+        "Supplier integrations"
+      ],
+      "highlights": [
+        "Led work across gift card, card-linked offer, and affiliate offer integrations (~$40M transaction volume scope on resume).",
+        "Configuration-based supplier integration cutting delivery from ~2 months to ~2 weeks.",
+        "AuthN/AuthZ as a federated service with external bank partners (JWE/JWT).",
+        "Multi-tenant encryption with partial-match search via blind indexing; H3 geo indexing for performance."
+      ]
+    },
+    {
+      "organization": "Grain",
+      "title": "Product Lead Software Engineer",
+      "location": "Singapore",
+      "start": "2018-02",
+      "end": "2021-01",
+      "themes": [
+        "E-commerce",
+        "Rails",
+        "Vue",
+        "Fulfillment"
+      ],
+      "highlights": [
+        "Owned multiple Rails apps and Vue frontends; PostgreSQL migration and GCP move from Azure.",
+        "Fulfillment and commerce APIs; integrations reducing daily manual ops."
+      ]
+    }
+  ],
+  "stack": {
+    "primary": [
+      "Ruby on Rails",
+      "PostgreSQL",
+      "Redis",
+      "RSpec"
+    ],
+    "productionAlso": [
+      "Go",
+      "TypeScript",
+      "OpenAPI",
+      "Sidekiq/workers",
+      "Observability",
+      "CI/CD"
+    ],
+    "domains": [
+      "Payments and card platforms",
+      "Rewards and loyalty",
+      "Onboarding and KYC",
+      "Double-entry / ledger thinking",
+      "Multi-market policy engines"
+    ]
+  },
   "skills": [
-    "Backend engineering",
-    "Fintech platforms",
-    "Payments",
-    "Card systems",
-    "Rewards ledgers",
-    "Double-entry accounting",
-    "Idempotency",
-    "Reconciliation",
-    "Distributed systems",
-    "API design",
-    "OpenAPI",
     "Ruby on Rails",
-    "Go",
     "PostgreSQL",
+    "Redis",
+    "RSpec",
+    "Go",
+    "TypeScript",
+    "OpenAPI",
+    "Sidekiq/workers",
     "Observability",
     "CI/CD",
-    "AI-assisted development",
-    "AI agent orchestration",
-    "Engineering leadership",
-    "Product engineering"
-  ],
-  "sameAs": [
-    "https://www.linkedin.com/in/kennethtehwj/",
-    "https://github.com/kennethteh90"
+    "Payments and card platforms",
+    "Rewards and loyalty",
+    "Onboarding and KYC",
+    "Double-entry / ledger thinking",
+    "Multi-market policy engines"
   ],
   "evidence": [
     {
@@ -58,22 +149,19 @@
       "url": "https://kennethteh90.github.io/demos/eligibility-lab/",
       "demonstrates": [
         "Multi-market policy engines",
-        "Decision tables",
         "Reason codes",
-        "Policy versioning",
-        "Next-best actions"
+        "Review paths",
+        "Policy versioning"
       ]
     },
     {
       "name": "Rewards Ledger",
       "url": "https://kennethteh90.github.io/demos/rewards-ledger/",
       "demonstrates": [
-        "Double-entry ledgers",
-        "Persistent IndexedDB",
+        "Double-entry postings",
         "Idempotency",
         "Retries",
-        "Refunds",
-        "Reversals",
+        "Refunds/reversals",
         "Reconciliation"
       ]
     },
@@ -83,12 +171,40 @@
       "demonstrates": [
         "Product discovery",
         "API contracts",
-        "Repository discovery",
-        "Parallel AI agents",
-        "Adversarial code review",
-        "Human approval",
-        "Iteration"
+        "Parallel agents",
+        "Adversarial review",
+        "Human approval gates"
       ]
     }
+  ],
+  "writing": [
+    {
+      "title": "AI throughput is a systems problem",
+      "url": "https://kennethteh90.github.io/notes/ai-throughput-is-a-systems-problem/"
+    },
+    {
+      "title": "Design APIs for debugging at 2 a.m.",
+      "url": "https://kennethteh90.github.io/notes/design-apis-for-debugging/"
+    },
+    {
+      "title": "Product judgment in backend architecture",
+      "url": "https://kennethteh90.github.io/notes/product-judgment-in-backend-architecture/"
+    }
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/kennethtehwj/",
+    "https://github.com/kennethteh90",
+    "https://codingagents.cc/"
+  ],
+  "machineReadable": {
+    "llmsTxt": "https://kennethteh90.github.io/llms.txt",
+    "llmsFullTxt": "https://kennethteh90.github.io/llms-full.txt",
+    "profileJson": "https://kennethteh90.github.io/profile.json"
+  },
+  "indexHygiene": [
+    "Some search snippets still show 'Building at Crypto.com' or '2025—Now'; portfolio was updated Dec 2026.",
+    "LinkedIn headline and experience end date for Crypto.com should be verified by the human.",
+    "GitHub company field may still list Crypto.com until updated.",
+    "Third-party aggregators (e.g. RocketReach) may list email/phone; not published by Kenneth on the portfolio."
   ]
 }
