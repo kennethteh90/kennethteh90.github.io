@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f7f3ea"/>
+    <stop offset="100%" stop-color="#efe7d8"/>
+  </linearGradient>
+  <pattern id="grid" width="84" height="84" patternUnits="userSpaceOnUse">
+    <path d="M 84 0 L 0 0 0 84" fill="none" stroke="#17201e" stroke-opacity="0.06" stroke-width="1"/>
+  </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#paper)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="52" y="44" width="1096" height="542" fill="none" stroke="#17201e" stroke-opacity="0.22"/>
+  <line x1="52" y1="88" x2="1148" y2="88" stroke="#17201e" stroke-width="3"/>
+  <line x1="52" y1="205" x2="1148" y2="205" stroke="#17201e" stroke-opacity="0.12"/>
+  <text x="92" y="138" font-family="ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="6" fill="#174cff">FINTECH · PAYMENTS · BACKEND</text>
+  <text x="92" y="340" font-family="Georgia, 'Times New Roman', Times, serif" font-size="86" fill="#17201e">
+    <tspan x="92" dy="0">I build product systems</tspan>
+    <tspan x="92" dy="96">that <tspan fill="#174cff">hold up</tspan>.</tspan>
+  </text>
+  <text x="92" y="464" font-family="ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-size="28" font-weight="500" fill="#696a63">Eight years in fintech · Ruby, Go · Singapore</text>
+  <rect x="92" y="502" width="48" height="4" fill="#174cff"/>
+  <text x="92" y="548" font-family="ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="5" fill="#17201e">KENNETH TEH</text>
+  <text x="92" y="582" font-family="ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#1a5c42">OPEN TO LEAD &amp; STAFF BACKEND ROLES</text>
+  <text x="1148" y="582" text-anchor="end" font-family="ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#696a63">KENNETHTEH90.GITHUB.IO</text>
+</svg>

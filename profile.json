@@ -16,7 +16,9 @@
       "Real-money rewards and settlement"
     ]
   },
-  "email": "kennethteh90@gmail.com",
+  "contactVia": [
+    "https://www.linkedin.com/in/kennethtehwj/"
+  ],
   "summary": "Product-minded backend engineering leader specialising in fintech platforms, payments, card systems, rewards, onboarding, distributed systems, API design, and evidence-driven AI-assisted delivery. Open to Lead and Staff backend roles in Singapore.",
   "openTo": [
     "Lead Engineer",

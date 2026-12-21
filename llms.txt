@@ -13,8 +13,8 @@ Core skills: backend engineering; fintech and card platforms; payments; rewards 
 - [Portfolio](https://kennethteh90.github.io/): Career summary, selected experience, technical capabilities, interactive engineering demonstrations, and contact details.
 - [LinkedIn](https://www.linkedin.com/in/kennethtehwj/): Full professional chronology.
 - [GitHub](https://github.com/kennethteh90): Public GitHub profile.
-- [Email](mailto:kennethteh90@gmail.com): kennethteh90@gmail.com
 - [Side projects](https://codingagents.cc/): Edge-hosted tools and experiments.
+- Contact: LinkedIn only (no public email or phone on the portfolio).
 
 ## Experience context
 
